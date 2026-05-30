@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Tutors — Websink Tutoring</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🎓</div>
+        Websink Tutoring
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="tutors.html" class="active">Find Tutors</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login-student.html" class="btn btn-secondary btn-sm">Student Login</a>
+        <a href="login-parent.html" class="btn btn-parent btn-sm">Parent Login</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="tutors.html">Find Tutors</a>
+    <a href="index.html#how-it-works">How It Works</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#faq">FAQ</a>
+    <div class="mobile-actions">
+      <a href="login-student.html" class="btn btn-secondary">Student Login</a>
+      <a href="login-parent.html" class="btn btn-parent">Parent Login</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <span class="badge badge-blue" style="margin-bottom:12px">500+ Verified Tutors</span>
+    <h1 class="display-2">Find Your Perfect Tutor</h1>
+    <p>Browse, filter, and connect with expert tutors across all subjects and levels.</p>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+  <div class="tutors-layout">
+
+    <!-- FILTERS SIDEBAR -->
+    <aside class="filters-sidebar">
+
+      <!-- Search -->
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" placeholder="Search by name or subject…" />
+      </div>
+
+      <div class="filter-card card">
+        <div class="filter-title">Subject</div>
+        <div class="filter-group">
+          <label class="filter-check"><input type="checkbox" value="mathematics" /> Mathematics</label>
+          <label class="filter-check"><input type="checkbox" value="science" /> Science</label>
+          <label class="filter-check"><input type="checkbox" value="english" /> English</label>
+          <label class="filter-check"><input type="checkbox" value="languages" /> Languages</label>
+          <label class="filter-check"><input type="checkbox" value="computer science" /> Computer Science</label>
+          <label class="filter-check"><input type="checkbox" value="economics" /> Economics</label>
+          <label class="filter-check"><input type="checkbox" value="history" /> History</label>
+        </div>
+      </div>
+
+      <div class="filter-card card">
+        <div class="filter-title">Level</div>
+        <div class="filter-group">
+          <label class="filter-check"><input type="checkbox" value="primary" /> Primary (KS1/KS2)</label>
+          <label class="filter-check"><input type="checkbox" value="gcse" /> GCSE</label>
+          <label class="filter-check"><input type="checkbox" value="alevel" /> A-Level</label>
+          <label class="filter-check"><input type="checkbox" value="ib" /> IB</label>
+          <label class="filter-check"><input type="checkbox" value="university" /> University</label>
+        </div>
+      </div>
+
+      <div class="filter-card card">
+        <div class="filter-title">Max Price</div>
+        <input type="range" class="range-slider" min="15" max="100" value="100" />
+        <div class="range-label"><span>£15/hr</span><span class="range-max">£100/hr</span></div>
+      </div>
+
+      <div class="filter-card card">
+        <div class="filter-title">Rating</div>
+        <div class="filter-group">
+          <label class="filter-check"><input type="checkbox" value="5" /> ★★★★★ (5.0)</label>
+          <label class="filter-check"><input type="checkbox" value="4" /> ★★★★☆ (4.0+)</label>
+          <label class="filter-check"><input type="checkbox" value="3" /> ★★★☆☆ (3.0+)</label>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- TUTORS GRID -->
+    <div>
+      <div class="results-header">
+        <span class="results-count">12 tutors found</span>
+        <select class="sort-select">
+          <option>Sort: Most Relevant</option>
+          <option>Highest Rated</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Most Reviews</option>
+        </select>
+      </div>
+
+      <div class="tutors-grid">
+
+        <div class="tutor-card card" data-name="sarah mitchell" data-subject="mathematics">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar">SM</div>
+            <div>
+              <div class="tutor-name">Sarah Mitchell</div>
+              <div class="tutor-subject">Mathematics</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.9 <span style="color:var(--gray-400)">(320)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-blue">GCSE</span>
+            <span class="badge badge-blue">A-Level</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£35 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="james okafor" data-subject="science">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#7C3AED,#A855F7)">JO</div>
+            <div>
+              <div class="tutor-name">James Okafor</div>
+              <div class="tutor-subject">Physics &amp; Chemistry</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.8 <span style="color:var(--gray-400)">(218)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-purple">A-Level</span>
+            <span class="badge badge-purple">University</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£42 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="emily chen" data-subject="english">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#10B981,#34D399)">EC</div>
+            <div>
+              <div class="tutor-name">Emily Chen</div>
+              <div class="tutor-subject">English Literature</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 5.0 <span style="color:var(--gray-400)">(441)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-green">GCSE</span>
+            <span class="badge badge-green">A-Level</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£38 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="amir hassan" data-subject="mathematics">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#F59E0B,#FCD34D)">AH</div>
+            <div>
+              <div class="tutor-name">Amir Hassan</div>
+              <div class="tutor-subject">Maths &amp; Economics</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★☆</span> 4.7 <span style="color:var(--gray-400)">(189)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-orange">Statistics</span>
+            <span class="badge badge-orange">Finance</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£30 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="priya sharma" data-subject="science">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#EF4444,#F87171)">PS</div>
+            <div>
+              <div class="tutor-name">Priya Sharma</div>
+              <div class="tutor-subject">Biology &amp; Chemistry</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.9 <span style="color:var(--gray-400)">(276)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-blue">GCSE</span>
+            <span class="badge badge-sky">IB</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£40 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="tom walker" data-subject="computer science">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#0EA5E9,#38BDF8)">TW</div>
+            <div>
+              <div class="tutor-name">Tom Walker</div>
+              <div class="tutor-subject">Computer Science</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.8 <span style="color:var(--gray-400)">(154)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-sky">Python</span>
+            <span class="badge badge-sky">Web Dev</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£45 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="claire dupont" data-subject="languages">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#8B5CF6,#C4B5FD)">CD</div>
+            <div>
+              <div class="tutor-name">Claire Dupont</div>
+              <div class="tutor-subject">French &amp; Spanish</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.9 <span style="color:var(--gray-400)">(203)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-purple">GCSE</span>
+            <span class="badge badge-purple">A-Level</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£36 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="daniel foster" data-subject="history">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#64748B,#94A3B8)">DF</div>
+            <div>
+              <div class="tutor-name">Daniel Foster</div>
+              <div class="tutor-subject">History &amp; Politics</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★☆</span> 4.6 <span style="color:var(--gray-400)">(97)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-blue">GCSE</span>
+            <span class="badge badge-blue">A-Level</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£28 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="mei zhang" data-subject="mathematics">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#06B6D4,#67E8F9)">MZ</div>
+            <div>
+              <div class="tutor-name">Mei Zhang</div>
+              <div class="tutor-subject">Mathematics</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 5.0 <span style="color:var(--gray-400)">(312)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-sky">Primary</span>
+            <span class="badge badge-sky">GCSE</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£32 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="oliver brooks" data-subject="economics">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#D97706,#F59E0B)">OB</div>
+            <div>
+              <div class="tutor-name">Oliver Brooks</div>
+              <div class="tutor-subject">Economics &amp; Business</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.8 <span style="color:var(--gray-400)">(143)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-orange">A-Level</span>
+            <span class="badge badge-orange">University</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£48 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="sophie martin" data-subject="science">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#EC4899,#F9A8D4)">SO</div>
+            <div>
+              <div class="tutor-name">Sophie Martin</div>
+              <div class="tutor-subject">Biology</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.7 <span style="color:var(--gray-400)">(188)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-blue">GCSE</span>
+            <span class="badge badge-blue">A-Level</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£37 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+        <div class="tutor-card card" data-name="raj patel" data-subject="computer science">
+          <div class="tutor-card-top">
+            <div class="tutor-avatar" style="background:linear-gradient(135deg,#14B8A6,#5EEAD4)">RP</div>
+            <div>
+              <div class="tutor-name">Raj Patel</div>
+              <div class="tutor-subject">Computer Science</div>
+              <div class="tutor-verified">✓ Verified</div>
+            </div>
+          </div>
+          <div class="tutor-rating"><span class="stars">★★★★★</span> 4.9 <span style="color:var(--gray-400)">(227)</span></div>
+          <div class="tutor-tags" style="margin-top:12px">
+            <span class="badge badge-green">Java</span>
+            <span class="badge badge-green">AI/ML</span>
+          </div>
+          <div class="tutor-footer">
+            <div class="tutor-price">£50 <span>/ hour</span></div>
+            <a href="tutor-profile.html" class="btn btn-primary btn-sm">View Profile</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <div class="logo-icon">🎓</div>
+          Websink Tutoring
+        </a>
+        <p class="footer-desc">Expert 1-to-1 tutoring for every student, every subject, every level.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">f</a>
+          <a href="#" class="social-btn">𝕏</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="tutors.html">Find a Tutor</a></li>
+          <li><a href="index.html#how-it-works">How It Works</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="#">Help Centre</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="login-student.html">Student Login</a></li>
+          <li><a href="login-parent.html">Parent Login</a></li>
+          <li><a href="#">Become a Tutor</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Websink Tutoring. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

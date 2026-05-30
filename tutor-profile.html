@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarah Mitchell — Websink Tutoring</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🎓</div>
+        Websink Tutoring
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="tutors.html" class="active">Find Tutors</a>
+        <a href="index.html#how-it-works">How It Works</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login-student.html" class="btn btn-secondary btn-sm">Student Login</a>
+        <a href="login-parent.html" class="btn btn-parent btn-sm">Parent Login</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="tutors.html">Find Tutors</a>
+    <div class="mobile-actions">
+      <a href="login-student.html" class="btn btn-secondary">Student Login</a>
+      <a href="login-parent.html" class="btn btn-parent">Parent Login</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PROFILE HERO -->
+<div class="profile-hero">
+  <div class="container">
+    <a href="tutors.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--gray-500);font-size:.875rem;margin-bottom:24px;transition:var(--transition)" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--gray-500)'">
+      ← Back to Tutors
+    </a>
+    <div class="profile-header">
+      <div class="profile-avatar-lg">SM</div>
+      <div style="flex:1">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+          <h1 class="heading-1" style="font-size:2rem">Sarah Mitchell</h1>
+          <span class="badge badge-green">✓ Verified</span>
+        </div>
+        <div class="profile-meta">
+          <span class="profile-meta-item">📚 Mathematics &amp; Physics</span>
+          <span class="profile-meta-item">🎓 Oxford University, MEng</span>
+          <span class="profile-meta-item">📍 London, UK</span>
+          <span class="profile-meta-item">🌐 Online Only</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+          <div style="display:flex;align-items:center;gap:6px">
+            <span style="color:#F59E0B;font-size:1.125rem">★★★★★</span>
+            <strong>4.9</strong>
+            <span style="color:var(--gray-500);font-size:.875rem">(320 reviews)</span>
+          </div>
+          <span style="color:var(--gray-400)">|</span>
+          <span style="color:var(--gray-600);font-size:.9375rem">320 sessions completed</span>
+          <span style="color:var(--gray-400)">|</span>
+          <span style="color:var(--gray-600);font-size:.9375rem">5 years experience</span>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap">
+          <span class="badge badge-blue">GCSE</span>
+          <span class="badge badge-blue">A-Level</span>
+          <span class="badge badge-sky">IB</span>
+          <span class="badge badge-sky">Algebra</span>
+          <span class="badge badge-sky">Calculus</span>
+          <span class="badge badge-green">Mechanics</span>
+          <span class="badge badge-green">Statistics</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROFILE LAYOUT -->
+<div class="container">
+  <div class="profile-layout">
+
+    <!-- MAIN CONTENT -->
+    <div class="profile-content">
+
+      <!-- About -->
+      <div class="profile-section card reveal">
+        <h2>About Me</h2>
+        <p style="color:var(--gray-600);line-height:1.8;margin-bottom:16px">
+          Hi! I'm Sarah, a passionate Mathematics and Physics tutor with over 5 years of experience helping students at all levels achieve their academic goals. I graduated with a First Class MEng from Oxford University, where I specialised in Applied Mathematics.
+        </p>
+        <p style="color:var(--gray-600);line-height:1.8;margin-bottom:16px">
+          My teaching approach is completely tailored to each student — I believe there's no "one size fits all" in education. I use real-world examples, visual explanations, and a Socratic questioning method to help students build genuine understanding rather than just memorising formulas.
+        </p>
+        <p style="color:var(--gray-600);line-height:1.8">
+          I have an outstanding track record: 94% of my GCSE students achieve grade 7 or above, and 88% of my A-Level students achieve an A or A*. I genuinely love teaching and take pride in every student's progress.
+        </p>
+      </div>
+
+      <!-- Availability -->
+      <div class="profile-section card reveal">
+        <h2>Weekly Availability</h2>
+        <p style="color:var(--gray-500);font-size:.875rem;margin-bottom:20px">Click an available slot to select it for your booking.</p>
+        <div class="availability-grid">
+          <div class="day-col">
+            <div class="day-label">Mon</div>
+            <div class="time-slot available">9am</div>
+            <div class="time-slot booked">11am</div>
+            <div class="time-slot available">2pm</div>
+            <div class="time-slot available">4pm</div>
+            <div class="time-slot booked">6pm</div>
+          </div>
+          <div class="day-col">
+            <div class="day-label">Tue</div>
+            <div class="time-slot booked">9am</div>
+            <div class="time-slot available">11am</div>
+            <div class="time-slot available">2pm</div>
+            <div class="time-slot booked">4pm</div>
+            <div class="time-slot available">6pm</div>
+          </div>
+          <div class="day-col">
+            <div class="day-label">Wed</div>
+            <div class="time-slot available">9am</div>
+            <div class="time-slot available">11am</div>
+            <div class="time-slot booked">2pm</div>
+            <div class="time-slot available">4pm</div>
+            <div class="time-slot available">6pm</div>
+          </div>
+          <div class="day-col">
+            <div class="day-label">Thu</div>
+            <div class="time-slot booked">9am</div>
+            <div class="time-slot booked">11am</div>
+            <div class="time-slot available">2pm</div>
+            <div class="time-slot available">4pm</div>
+            <div class="time-slot booked">6pm</div>
+          </div>
+          <div class="day-col">
+            <div class="day-label">Fri</div>
+            <div class="time-slot available">9am</div>
+            <div class="time-slot available">11am</div>
+            <div class="time-slot available">2pm</div>
+            <div class="time-slot booked">4pm</div>
+            <div class="time-slot available">6pm</div>
+          </div>
+          <div class="day-col">
+            <div class="day-label">Sat</div>
+            <div class="time-slot available">10am</div>
+            <div class="time-slot available">12pm</div>
+            <div class="time-slot booked">2pm</div>
+            <div class="time-slot available">4pm</div>
+            <div class="time-slot booked">6pm</div>
+          </div>
+          <div class="day-col">
+            <div class="day-label">Sun</div>
+            <div class="time-slot booked">10am</div>
+            <div class="time-slot available">12pm</div>
+            <div class="time-slot available">2pm</div>
+            <div class="time-slot booked">4pm</div>
+            <div class="time-slot booked">6pm</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:16px;margin-top:16px">
+          <div style="display:flex;align-items:center;gap:6px;font-size:.8125rem;color:var(--gray-600)">
+            <div style="width:14px;height:14px;border-radius:4px;background:var(--primary-light)"></div> Available
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;font-size:.8125rem;color:var(--gray-600)">
+            <div style="width:14px;height:14px;border-radius:4px;background:var(--gray-100)"></div> Booked
+          </div>
+        </div>
+      </div>
+
+      <!-- Reviews -->
+      <div class="profile-section card reveal">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px">
+          <h2 style="margin-bottom:0">Student Reviews</h2>
+          <div style="text-align:right">
+            <div style="font-size:2rem;font-weight:800;color:var(--gray-900)">4.9</div>
+            <div style="color:#F59E0B">★★★★★</div>
+            <div style="font-size:.8125rem;color:var(--gray-500)">320 reviews</div>
+          </div>
+        </div>
+
+        <div class="review-item">
+          <div class="review-header">
+            <div class="review-avatar">LW</div>
+            <div>
+              <div style="font-weight:600;font-size:.9375rem">Linda Wilson</div>
+              <div style="font-size:.8125rem;color:var(--gray-500)">Parent · 2 weeks ago</div>
+            </div>
+            <div style="margin-left:auto;color:#F59E0B">★★★★★</div>
+          </div>
+          <p style="color:var(--gray-600);font-size:.9375rem;line-height:1.7">Sarah is absolutely incredible. My daughter went from failing to getting an A* in just three months. Patient, encouraging, and brilliant at explaining complex topics in a simple way.</p>
+        </div>
+
+        <div class="review-item">
+          <div class="review-header">
+            <div class="review-avatar" style="background:var(--accent-light);color:var(--accent)">RK</div>
+            <div>
+              <div style="font-weight:600;font-size:.9375rem">Rayan Khan</div>
+              <div style="font-size:.8125rem;color:var(--gray-500)">Student · 1 month ago</div>
+            </div>
+            <div style="margin-left:auto;color:#F59E0B">★★★★★</div>
+          </div>
+          <p style="color:var(--gray-600);font-size:.9375rem;line-height:1.7">Best tutor I've ever had. Sarah doesn't just teach you the answer — she teaches you how to think. My A-Level Maths grade went from a C to an A in one term. Highly recommend.</p>
+        </div>
+
+        <div class="review-item">
+          <div class="review-header">
+            <div class="review-avatar" style="background:#D1FAE5;color:#065F46">MP</div>
+            <div>
+              <div style="font-weight:600;font-size:.9375rem">Maria Patel</div>
+              <div style="font-size:.8125rem;color:var(--gray-500)">Parent · 2 months ago</div>
+            </div>
+            <div style="margin-left:auto;color:#F59E0B">★★★★★</div>
+          </div>
+          <p style="color:var(--gray-600);font-size:.9375rem;line-height:1.7">Wonderful tutor, very organised and professional. Always sends prep materials before each session and a summary afterwards. My son looks forward to every lesson.</p>
+        </div>
+
+        <button class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:16px;border:1.5px solid var(--gray-200)">
+          Load More Reviews
+        </button>
+      </div>
+
+    </div>
+
+    <!-- BOOKING SIDEBAR -->
+    <div>
+      <div class="booking-card card">
+        <div class="booking-price">£35 <span>/ hour</span></div>
+        <div style="color:var(--gray-500);font-size:.875rem;margin-bottom:4px">Free 20-min intro call</div>
+        <div style="color:var(--success);font-size:.875rem;font-weight:600;margin-bottom:20px">✓ Usually responds within 1 hour</div>
+
+        <div style="background:var(--gray-50);border-radius:var(--radius-md);padding:14px;margin-bottom:20px">
+          <div style="font-size:.875rem;font-weight:600;color:var(--gray-700);margin-bottom:10px">Session includes:</div>
+          <div style="display:flex;flex-direction:column;gap:6px;font-size:.8125rem;color:var(--gray-600)">
+            <div>✓ 1-to-1 video session</div>
+            <div>✓ Interactive whiteboard</div>
+            <div>✓ Session recording</div>
+            <div>✓ Post-session notes</div>
+            <div>✓ Progress tracking</div>
+          </div>
+        </div>
+
+        <div class="booking-form">
+          <div class="form-field">
+            <label>Subject</label>
+            <select>
+              <option>Mathematics — GCSE</option>
+              <option>Mathematics — A-Level</option>
+              <option>Physics — GCSE</option>
+              <option>Physics — A-Level</option>
+              <option>Statistics</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>Session Length</label>
+            <select>
+              <option>30 minutes — £17.50</option>
+              <option selected>1 hour — £35.00</option>
+              <option>1.5 hours — £52.50</option>
+              <option>2 hours — £70.00</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>Preferred Date</label>
+            <input type="date" />
+          </div>
+        </div>
+
+        <button class="btn btn-primary booking-form-submit" style="width:100%;justify-content:center;font-size:1rem;padding:14px">
+          Book a Session
+        </button>
+        <button class="btn btn-ghost" style="width:100%;justify-content:center;margin-top:8px;color:var(--primary)">
+          📩 Message Sarah
+        </button>
+      </div>
+
+      <!-- Stats Card -->
+      <div class="card" style="padding:24px;margin-top:16px">
+        <div style="font-size:.875rem;font-weight:700;color:var(--gray-700);margin-bottom:16px;text-transform:uppercase;letter-spacing:.05em">Tutor Stats</div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;justify-content:space-between;font-size:.9375rem">
+            <span style="color:var(--gray-600)">Response time</span>
+            <strong>Under 1 hour</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:.9375rem">
+            <span style="color:var(--gray-600)">Sessions completed</span>
+            <strong>320</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:.9375rem">
+            <span style="color:var(--gray-600)">Repeat students</span>
+            <strong>89%</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:.9375rem">
+            <span style="color:var(--gray-600)">Teaching since</span>
+            <strong>2019</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:.9375rem">
+            <span style="color:var(--gray-600)">DBS checked</span>
+            <strong style="color:var(--success)">✓ Yes</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer" style="margin-top:64px">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p class="footer-copy">© 2025 Websink Tutoring. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="tutors.html">Back to Tutors</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

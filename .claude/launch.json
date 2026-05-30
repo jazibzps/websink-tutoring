@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "online-tutoring",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "3456", "--directory", "C:\\Users\\Jazib\\Desktop\\websink attendance\\online-tutoring"],
+      "port": 3456
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parent Login — Websink Tutoring</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+</head>
+<body>
+
+<div class="login-page">
+
+  <!-- LEFT VISUAL PANEL -->
+  <div class="login-visual parent-visual">
+    <div class="login-visual-content">
+      <div class="login-visual-icon">👨‍👩‍👧</div>
+      <h2>Welcome Back, Parent!</h2>
+      <p>Monitor your child's progress, manage bookings, communicate with tutors, and review session reports — all from your parent dashboard.</p>
+      <div class="login-visual-badges">
+        <span class="login-visual-badge">📊 Progress Dashboard</span>
+        <span class="login-visual-badge">📅 Manage Bookings</span>
+        <span class="login-visual-badge">💳 Billing & Invoices</span>
+        <span class="login-visual-badge">💬 Tutor Messaging</span>
+      </div>
+
+      <!-- Testimonial snippet -->
+      <div style="margin-top:40px;background:rgba(255,255,255,.15);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:20px;text-align:left">
+        <p style="font-size:.9375rem;line-height:1.7;margin-bottom:14px;opacity:.95">"The parent dashboard gives me full visibility. I can see exactly what topics were covered and how my son is progressing."</p>
+        <div style="display:flex;align-items:center;gap:10px">
+          <div style="width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.875rem">MP</div>
+          <div>
+            <div style="font-weight:600;font-size:.875rem">Maria Patel</div>
+            <div style="font-size:.75rem;opacity:.75">Parent of Year 9 student</div>
+          </div>
+          <div style="margin-left:auto;color:#FCD34D;font-size:.875rem">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT FORM PANEL -->
+  <div class="login-form-side">
+    <div class="login-form-inner">
+
+      <a href="index.html" class="login-back">← Back to Home</a>
+
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+        <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--parent-color),#A855F7);display:flex;align-items:center;justify-content:center;color:white;font-size:1rem">🎓</div>
+        <span style="font-size:.875rem;font-weight:600;color:var(--gray-500)">Websink Tutoring</span>
+      </div>
+
+      <h1>Parent Sign In</h1>
+      <p class="subtitle">New here? <a href="#" class="form-link parent-link">Create a parent account →</a></p>
+
+      <form class="login-form" novalidate>
+
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <div class="input-wrapper">
+            <span class="input-icon">✉️</span>
+            <input id="email" type="email" class="form-input parent-input" placeholder="you@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔒</span>
+            <input id="password" type="password" class="form-input parent-input" placeholder="Enter your password" required />
+          </div>
+        </div>
+
+        <div class="form-options">
+          <label class="form-check">
+            <input type="checkbox" /> Remember me
+          </label>
+          <a href="#" class="form-link parent-link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-parent btn-lg login-submit" style="width:100%;justify-content:center">
+          Sign In to Dashboard
+        </button>
+
+        <div class="divider"><span>or continue with</span></div>
+
+        <div class="social-logins">
+          <button type="button" class="social-login-btn">
+            <span>G</span> Google
+          </button>
+          <button type="button" class="social-login-btn">
+            <span>🍎</span> Apple
+          </button>
+          <button type="button" class="social-login-btn">
+            <span style="color:#1877F2;font-weight:700">f</span> Facebook
+          </button>
+        </div>
+
+      </form>
+
+      <!-- Parent features highlight -->
+      <div style="background:var(--parent-light);border-radius:var(--radius-md);padding:16px;margin-top:24px">
+        <div style="font-size:.8125rem;font-weight:700;color:var(--parent-color);margin-bottom:10px">Your Parent Dashboard includes:</div>
+        <div style="display:flex;flex-direction:column;gap:6px;font-size:.8125rem;color:var(--gray-600)">
+          <div>✓ Real-time session reports</div>
+          <div>✓ Progress charts & grade tracking</div>
+          <div>✓ Direct tutor messaging</div>
+          <div>✓ Booking & payment management</div>
+          <div>✓ Multiple child profiles</div>
+        </div>
+      </div>
+
+      <div class="switch-login">
+        Are you a student? <a href="login-student.html" style="font-weight:600;color:var(--primary);margin-left:4px">Student Login →</a>
+      </div>
+
+      <p style="text-align:center;font-size:.75rem;color:var(--gray-400);margin-top:20px">
+        By signing in you agree to our <a href="#" style="color:var(--gray-500)">Terms of Service</a> and <a href="#" style="color:var(--gray-500)">Privacy Policy</a>.
+      </p>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  const _sb = window.supabase.createClient(
+    'https://yziispzvqxdfesfuptae.supabase.co',
+    'sb_publishable_K5iBIoHB-QAsCcwcoQsIew_gr6FNF1G'
+  );
+  document.querySelector('.login-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = document.querySelector('.login-submit');
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+    btn.textContent = 'Signing in…'; btn.disabled = true;
+    const { error } = await _sb.auth.signInWithPassword({ email, password });
+    if (error) {
+      btn.textContent = 'Sign In to Dashboard'; btn.disabled = false;
+      showToast('❌ ' + error.message);
+    } else {
+      showToast('🎉 Login successful! Redirecting…');
+      setTimeout(() => { window.location.href = '../app/index.html'; }, 1200);
+    }
+  });
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
